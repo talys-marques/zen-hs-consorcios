@@ -3,7 +3,6 @@
 Este repositório guarda o tema do Help Center (Zendesk Guide) da marca
 **HS Consórcios**. O Guide puxa o tema daqui:
 
-- branch `hml` → tema **HS Consórcios** de homologação
 - branch `main` → tema **HS Consórcios** de produção
 
 ## Com quem você está falando

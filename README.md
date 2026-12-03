@@ -1,7 +1,7 @@
-# HS Consórcios [v1.10.0]
+# HS Consórcios [v1.11.0]
 
 Tema do Help Center gerado automaticamente pelo `build.py` do projeto de temas
-Zendesk, a partir de `cores/prd/` (v1.10.0) + `brands/hsconsorcios/`.
+Zendesk, a partir de `cores/prd-hs/` (v1.11.0) + `brands/hsconsorcios/`.
 
 **Mudanças aqui só por pull request**, nunca direto na branch do ambiente.
 O publish substitui o conteúdo inteiro, mas se recusa a rodar enquanto houver
